@@ -1,0 +1,373 @@
+﻿puesto,puntaje,cobertura,novedad,medios,noticias,parecidas_8_semanas_previas,provincia,titulo,lista_medios
+1,24.0,24,1.00,5,9,0,Chaco,"Detuvieron en Chaco a un periodista acusado de atropellar y matar a un policía, escapar y señalar a otro conductor",La Nación | Clarín | Infobae | Diario Popular | TN
+2,23.8,26,0.92,5,11,1,Buenos Aires,"Quién es Enrique Carrera, el empresario que le disparó a su hijo con un rifle de aire comprimido en Ezeiza",La Nación | Infobae | El Tribuno | La Gaceta | TN
+3,21.9,25,0.88,6,7,1,Entre Ríos,Una venganza narco y dos víctimas equivocadas: la hipótesis detrás del doble crimen en Entre Ríos,La Nación | El Litoral | Clarín | Infobae | TN | El Tribuno
+4,20.4,23,0.89,5,8,1,,Murió una joven detenida en una comisaría policial de Barracas: investigan las causas,Clarín | Infobae | TN | La Nación | El Tribuno
+5,19.0,19,1.00,3,10,0,Santa Fe,Detuvieron a un adolescente de 15 años por incendiar una escuela en Santa Fe,La Nación | El Litoral | Infobae
+6,18.0,21,0.86,5,6,1,CABA,Villa Devoto: un taxista arrastró varios metros a un automovilista y fue detenido,La Nación | Infobae | Diario Popular | El Litoral | TN
+7,17.0,17,1.00,4,5,0,CABA,Detuvieron a un “falso gurú” en Colegiales que vendía hongos alucinógenos como parte de tratamientos holísticos,La Nación | Clarín | Infobae | TN
+8,16.0,16,1.00,4,4,0,CABA,Un docente de La Boca invitaba a sus alumnos a consumir drogas y los incitaba a prostituirse: quedó en prisión preventiva,La Nación | Clarín | Infobae | TN
+9,14.0,22,0.64,5,7,4,Buenos Aires,Recapturaron al femicida que se sacó la tobillera electrónica y se escapó mientras cumplía prisión domiciliaria,Clarín | TN | La Nación | Infobae | La Gaceta
+10,14.0,14,1.00,3,5,0,Buenos Aires,Encontraron el cuerpo de una beba recién nacida enterrado en una casa abandonada en Mar del Plata,La Nación | Infobae | TN
+11,13.0,13,1.00,3,4,0,Córdoba,"Brutal ataque en Córdoba: dio marcha atrás con su auto, bajó y noqueó de una trompada a un hombre que caminaba por la calle",La Nación | Infobae | TN
+12,12.9,15,0.86,3,6,1,Chaco,La mamá de la adolescente que murió en Chaco denunció que la directora le recomendó a su hija hacer reiki por el bullying,Infobae | La Gaceta | TN
+13,12.8,16,0.80,4,4,1,,“¿Cómo robo una Hilux?”: la consulta a Inteligencia Artificial que permitió desbaratar una banda de ladrones de camionetas,Clarín | El Litoral | TN | Infobae
+14,12.0,12,1.00,3,3,0,Buenos Aires,Un joven de 23 años fue a comprar un celular en La Matanza y lo asesinaron a balazos,La Nación | Clarín | TN
+15,12.0,12,1.00,3,3,0,Buenos Aires,Detuvieron a un hombre armado tras un choque en la General Paz,La Nación | Infobae | TN
+16,12.0,12,1.00,3,3,0,,Imputaron a un hombre sin una pierna y una mano por el femicidio de su abuela: sospechan que la mató con una prótesis,Clarín | TN | La Gaceta
+17,12.0,12,1.00,3,3,0,,"Se subieron al techo de una iglesia para robar una campana, pero la abandonaron porque era muy pesada",La Nación | La Gaceta | El Litoral
+18,12.0,12,1.00,3,3,0,CABA,Cayó tras un robo en Villa del Parque el último prófugo por el crimen de un jubilado en Núñez,La Nación | Infobae | TN
+19,12.0,12,1.00,3,3,0,Corrientes,Violento robo en Corrientes: delincuentes sedaron a tres peones y torturaron a un médico de 82 años durante 10 horas,TN | Clarín | Infobae
+20,10.7,16,0.67,4,4,2,,Delincuentes hicieron un boquete para robar celulares en Barrio Norte y cayeron ocho horas después en un hotel de Once,TN | La Nación | El Tribuno | El Litoral
+21,10.6,17,0.62,4,5,3,,"Un adolescente conducía una 4x4, perdió el control cerca del Mercado Central y volcó: murió una chica de 15 años",Infobae | La Nación | TN | Clarín
+22,10.4,13,0.80,3,4,1,,Una turista argentina de 36 años murió ahogada en una playa nudista: cómo ocurrió la tragedia,Infobae | Diario Popular | La Gaceta
+23,10.4,13,0.80,3,4,1,Salta,Atacaron con arma blanca a un comisario en barrio Pinares,El Tribuno | Infobae | El Litoral
+24,10.0,20,0.50,5,5,0,,Comenzó el juicio a una mujer trans acusada de abusar de siete presas en una cárcel de Córdoba,La Capital | Infobae | El Litoral | La Gaceta | TN
+25,9.1,16,0.57,4,4,3,CABA,"Cayó una banda narco en La Boca: siete detenidos, un búnker cerrado y armas secuestradas",Clarín | Infobae | Diario Popular | TN
+26,9.0,12,0.75,3,3,1,,Mataron a un chico de 13 años durante una fiesta en Guernica: detuvieron al sospechoso en la casa de su abuela,TN | El Litoral | Infobae
+27,9.0,12,0.75,3,3,1,,Pelea a golpes entre un chofer y un vendedor en un colectivo,Diario Popular | El Tribuno | TN
+28,9.0,9,1.00,2,3,0,,Encontraron muertos a una mujer y a su hijo en Córdoba: el dato clave que aportó la empleada doméstica,TN | Infobae
+29,8.0,8,1.00,2,2,0,,Cayó Chicharrita tras el robo a una barbería y atacar a policías con una tijera y una navaja,El Territorio | Infobae
+30,8.0,8,1.00,2,2,0,,La Justicia argentina busca a una mujer que desapareció con su hija: sospechan que cruzó la frontera ilegalmente,La Gaceta | El Litoral
+31,8.0,8,1.00,2,2,0,,"Lo apuñalaron seis veces, le perforaron el corazón y está grave: la hermana quedó detenida y es la principal sospechosa",TN | Infobae
+32,8.0,8,1.00,2,2,0,,Desmantelaban un auto robado y fueron detenidos en la villa Zavaleta: un ladrón intentó escapar arrojándose al Riachuelo,La Nación | Diario Popular
+33,8.0,8,1.00,2,2,0,,Insólito operativo en El Chocón: fueron a salvar a una mujer del agua y descubrieron que huía tras quemar un auto robado,Clarín | TN
+34,8.0,8,1.00,2,2,0,,Se hicieron pasar por clientes en una funeraria y la asaltaron: golpearon a un hombre de 77 años y maniataron a una empleada,El Litoral | TN
+35,8.0,8,1.00,2,2,0,,Desbaratan una red de tráfico ilegal de armas que operaba por encomienda,Clarín | El Litoral
+36,8.0,8,1.00,2,2,0,,"“¿Quién molesta a esta hora?”: asesinaron al ex chofer del Patrón del Mal, detenido con más de 359 kilos de cocaína",Infobae | El Tribuno
+37,8.0,8,1.00,2,2,0,Chaco,La autopsia de la beba muerta en Chaco descartó la versión del accidente doméstico y complicó a sus padres,Infobae | TN
+38,8.0,8,1.00,2,2,0,,Denunciaron un brutal ataque en grupo contra un enfermero en Salta y buscan identificar a los agresores,Infobae | El Tribuno
+39,8.0,8,1.00,2,2,0,,Colastiné Norte: denuncian que un joven golpeó y tomó del cuello a su pareja de 17 años,El Litoral | El Liberal
+40,8.0,8,1.00,2,2,0,,Gatilleros irrumpen en una casa y matan a un hombre delante de su madre,La Capital | Infobae
+41,8.0,8,1.00,2,2,0,Buenos Aires,La Matanza: ladrones persiguieron a un motociclista y lo mataron a tiros para robarle,TN | La Nación
+42,8.0,8,1.00,2,2,0,,"Un operativo por el robo de un celular remató la grabación del video de Antiman, el rapero “tumbero”",La Capital | La Nación
+43,8.0,8,1.00,2,2,0,,Detuvieron en España a un prófugo argentino acusado de abusar de dos menores: será extraditado,Clarín | Infobae
+44,7.2,12,0.60,3,3,2,Santa Fe,Rosario: se entregó el hombre que golpeó a traición al empleado de un kiosco luego de que le negaran el uso del baño,Infobae | Diario Popular | TN
+45,6.8,9,0.75,2,3,1,,Investigan un ataque a tiros en San Cayetano: un joven de 24 años está grave,La Gaceta | El Litoral
+46,6.3,32,0.20,7,11,17,,Femicidio de Micaela García: Néstor Pavón fue condenado a prisión perpetua,Clarín | La Nación | Infobae | TN | La Capital | Diario Popular | El Territorio
+47,6.0,12,0.50,3,3,3,,Una nena de 12 años está embarazada por segunda vez en seis meses: detuvieron a un adolescente en Santiago del Estero,La Gaceta | TN | El Liberal
+48,6.0,6,1.00,1,3,0,Misiones,Violento despiste sobre ruta 14 en Oberá: Tres adultos terminaron en coma y hay tres menores heridos,El Territorio
+49,6.0,6,1.00,1,3,0,,Copa Argentina 2026: cuatro detenidos por vender entradas falsas en Santiago,El Liberal
+50,5.3,8,0.67,2,2,1,,Atacaron a una automovilista para robar su celular y fueron detenidos en una estación del subterráneo,La Nación | Infobae
+51,5.3,8,0.67,2,2,1,,Escándalo en la fuerza policial: una oficial denunció a dos colegas por difundir video íntimo,El Liberal | El Tribuno
+52,5.3,8,0.67,2,2,1,,Detuvieron en La Bombonera a un prófugo acusado de estafas por 95.000 dólares con criptomonedas,La Nación | Infobae
+53,5.0,5,1.00,1,2,0,,Investigación conjunta terminó con allanamientos por hurto agravado y asociación ilícita,El Territorio
+54,5.0,5,1.00,1,2,0,,Detuvieron al presidente de Amalia: lo acusan de balear a otro hombre en el sur de la capital,La Gaceta
+55,5.0,5,1.00,1,2,0,,El relato de la hermana del policía baleado en Punta Lara: “Me di vuelta y venía corriendo ensangrentado”,Infobae
+56,5.0,5,1.00,1,2,0,,"Tres sujetos, armados y encapuchados, robaron 3 millones a comerciante",El Liberal
+57,5.0,5,1.00,1,2,0,Santa Cruz,Santa Cruz: un nene de 9 años se bajó del auto para pedirle ayuda a la Policía y su madre lo ahorcó con una campera,TN
+58,5.0,5,1.00,1,2,0,CABA,Identificaron al conductor que murió al descompensarse y chocar en barrio Belgrano,El Liberal
+59,5.0,5,1.00,1,2,0,,Adolescentes graves tras chocar contra un automóvil,El Liberal
+60,5.0,5,1.00,1,2,0,,Endurecieron las leyes para combatir el vandalismo rural,La Gaceta
+61,4.8,20,0.24,5,5,16,Santa Fe,Caso Loan Peña: el exabogado de Laudelina aseguró que habría muerto en un accidente y hubo un “pacto familiar” para ocultarlo,Clarín | Infobae | El Litoral | La Gaceta | TN
+62,4.5,12,0.38,3,3,5,,"Persecución y tiroteo en la Panamericana: un delincuente muerto, otro detenido y dos prófugos",La Nación | Clarín | TN
+63,4.5,6,0.75,1,3,1,Santiago del Estero,La Banda: un joven de 19 años recibió un disparo en el abdomen y pelea por su vida,El Liberal
+64,4.5,6,0.75,1,3,1,Santa Fe,"Crimen en la zona sur: allanamientos, secuestro de un auto y cuatro demorados por la PDI",La Capital
+65,4.0,8,0.50,2,2,2,,El misterio de la empleada doméstica paraguaya acusada de robar joyas y perros en las casas que limpiaba,Infobae | TN
+66,4.0,8,0.50,2,2,2,,Incineraron en Rafaela más de 450 kilos de droga secuestrados en la Ruta 34,El Litoral | El Territorio
+67,4.0,8,0.50,2,2,2,,Encontraron muerta a una mujer detrás de una iglesia y detuvieron a su expareja y otras dos personas,La Gaceta | El Litoral
+68,4.0,8,0.50,2,2,2,Mendoza,Un niño de 2 años murió atropellado por la camioneta de un fletero contratado por su familia en Mendoza,Infobae | TN
+69,4.0,8,0.50,2,2,0,,Estafó a 37 personas con falsos viajes turísticos y fue condenada a tres años de cárcel,La Capital | Infobae
+70,4.0,8,0.50,2,2,0,,"Desde Recoleta hasta Avellaneda: cruzó semáforos en rojo y huyó de la policía con una mujer cautiva, pero fue detenido y condenado",La Nación | Infobae
+71,4.0,4,1.00,1,1,0,,Preocupación en barrio Pichincha por el robo a una vinería durante la madrugada,La Capital
+72,4.0,4,1.00,1,1,0,,Tres allanamientos en distintas zonas de Rosario por una causa de estafas,La Capital
+73,4.0,4,1.00,1,1,0,,"Diario de un pedófilo: “Voy a ser el mayor hdp”, escribió el integrante de una banda que traficaba imágenes de menores abusados sexualmente",La Nación
+74,4.0,4,1.00,1,1,0,,"Escándalo en un colegio: le robaron un celular a un estudiante, difundieron el matrial íntimo y la Justicia intervino",El Liberal
+75,4.0,4,1.00,1,1,0,,Una mujer protagonizó un accidente de motos en Independencia y 3 de Febrero,El Liberal
+76,4.0,4,1.00,1,1,0,,Un avestruz de gran tamaño saltó un alambrado y atacó a picotazos a dos hombres en Quimilí,El Liberal
+77,4.0,4,1.00,1,1,0,,La policía detuvo a tres arrebatadores y recuperó un teléfono sustraído,El Liberal
+78,4.0,4,1.00,1,1,0,Santiago del Estero,La Policía de Santiago del Estero abrirá sus puertas con una muestra de actividades y demostraciones en vivo,El Liberal
+79,4.0,4,1.00,1,1,0,Santa Fe,Demoras en la autopista Santa Fe - Rosario por el incendio de un colectivo,El Litoral
+80,4.0,4,1.00,1,1,0,Santa Fe,Pidieron la absolución del productor de frutillas de Arroyo Leyes acusado por trata laboral,El Litoral
+81,4.0,4,1.00,1,1,0,Entre Ríos,Video: Prefectura rescató a un ciervo que era arrastrado por la crecida del río Paraná,El Litoral
+82,4.0,4,1.00,1,1,0,,Encontraron desvanecido en el monte a un hombre que era intensamente buscado,El Territorio
+83,4.0,4,1.00,1,1,0,Misiones,Una menor de 15 años atacó a puñaladas a un chico de su edad en una plazoleta de Oberá,El Territorio
+84,4.0,4,1.00,1,1,0,,Dejó todo para recuperar a su hijo y advierte que el niño sufre violencia,El Tribuno
+85,4.0,4,1.00,1,1,0,,Oralidad: La Sala Penal de la Corte de Justicia realizó su primera audiencia,El Tribuno
+86,4.0,4,1.00,1,1,0,,Cae un miembro del clan Díaz,La Gaceta
+87,4.0,4,1.00,1,1,0,,"Fotos de lesiones, audios y una denuncia penal: los detalles del caso que sacude al fútbol sanjuanino",La Gaceta
+88,4.0,4,1.00,1,1,0,,Una joven de 20 años dirigía una banda de “viudas negras” desde la cárcel: cómo organizaban los robos,La Gaceta
+89,4.0,4,1.00,1,1,0,,Robaron los cables y dejaron conexiones electrificadas en una plaza de barrio San Miguel: “Esto es un peligro”,La Gaceta
+90,4.0,4,1.00,1,1,0,Santa Fe,La causa sobre fraude en la Policía de Santa Fe sumó un nuevo exjefe detenido en Rosario,La Capital
+91,4.0,4,1.00,1,1,0,Mendoza,Desarticularon una banda que se dedicaba a robar a conductores de aplicación en Mendoza: hay dos menores detenidos,Infobae
+92,4.0,4,1.00,1,1,0,,Grave accidente sufre alumno en colegio del Bicentenario,El Liberal
+93,4.0,4,1.00,1,1,0,,Menores habrían sido abusadas por comerciante para el que trabajan,El Liberal
+94,4.0,4,1.00,1,1,0,,Empresario bandeño denunció a comerciante tucumano por una estafa de $12.000.000,El Liberal
+95,4.0,4,1.00,1,1,0,,Tensión por el desalojo de un pasillo con unas 50 personas en barrio Mariano Comas,El Litoral
+96,4.0,4,1.00,1,1,0,CABA,Video: impactante incendio en una obra de Chacarita con varios obreros atendidos,El Litoral
+97,4.0,4,1.00,1,1,0,,Fue detenido bajo sospecha de provocar un incendio en la casa de su expareja,El Territorio
+98,4.0,4,1.00,1,1,0,,Video: un ladrón apuñaló a un joven para robarle la bicicleta en Lomas del Mirador y lo dejó grave,TN
+99,4.0,4,1.00,1,1,0,,"Se hizo pasar por repartidora, robó 32 paquetes de Temu y Mercado Libre y desapareció: cómo la descubrieron",TN
+100,4.0,4,1.00,1,1,0,,El papá de la nena de 3 años que murió en General Alvarado pidió declarar y su abogada aseguró: “Tiene muchas cosas para contar”,TN
+101,4.0,4,1.00,1,1,0,,Estaba preso por otros delitos y ahora lo acusaron por un crimen de 2024 cometido en un búnker,La Capital
+102,4.0,4,1.00,1,1,0,,"Un DNI olvidado en la escena del crimen, la clave para atrapar a un “viudo negro” que mató de 74 puñaladas a su víctima",La Nación
+103,4.0,4,1.00,1,1,0,Buenos Aires,"Volvía a su casa, paró en un kiosco y lo apuñalaron para robarle en La Matanza",La Nación
+104,4.0,4,1.00,1,1,0,,"“¿Cómo robo una Hilux?“, la pregunta a una aplicación de IA realizada por una banda que buscaba consejos para sus golpes",La Nación
+105,4.0,4,1.00,1,1,0,,Socios para el crimen: tres bandas se unieron para dar un golpe de más de un millón de dólares,Clarín
+106,4.0,4,1.00,1,1,0,Santiago del Estero,Un empleado venezolano de una petrolera y a su esposa trader fueron denunciados por lavar casi USD 70 millones del crimen chileno en Argentina,Infobae
+107,4.0,4,1.00,1,1,0,Buenos Aires,"Dos motochorros adolescentes robaron una mochila en Morón, intentaron descartarla durante la fuga y terminaron detenidos",Infobae
+108,4.0,4,1.00,1,1,0,,Siete años de prisión por asaltar y atacar a tiros a una pareja,El Liberal
+109,4.0,4,1.00,1,1,0,,Rechazan hábeas corpus a enfermero por fentanilo y una víctima judicial,El Liberal
+110,4.0,4,1.00,1,1,0,Córdoba,Balearon a uno de los dueños de un comercio recién inaugurado en Córdoba: tres detenidos,El Litoral
+111,4.0,4,1.00,1,1,0,,Un joven fue imputado por atacar con un arma blanca a un policía en el cuello,El Litoral
+112,4.0,4,1.00,1,1,0,,Robaron papas y calabazas de una verdulería pero la policía los atrapó,El Litoral
+113,4.0,4,1.00,1,1,0,Córdoba,"Liberaron a 69 animales en Córdoba, entre ellos un carpincho usado en una exhibición publicitaria",El Litoral
+114,4.0,4,1.00,1,1,0,Misiones,"Oberá: secuestraron cocaína, un revólver y detuvieron a un paraguayo con prohibición de ingresar al país",El Territorio
+115,4.0,4,1.00,1,1,0,Misiones,Detuvieron en Posadas a un joven acusado de amenazar a vecinos para cobrarles por circular,El Territorio
+116,4.0,4,1.00,1,1,0,,Quedó atrapado tras chocar contra un pilar de alta tensión y fue rescatado en Santa Ana,El Territorio
+117,4.0,4,1.00,1,1,0,,"Forzó una ventana, prendió fuego la cocina de su ex y lo atraparon de noche en plena ruta",El Territorio
+118,4.0,4,1.00,1,1,0,Misiones,Compactaron más de 200 vehículos secuestrados en la Comisaría de Montecarlo para despejar depósitos judiciales,El Territorio
+119,4.0,4,1.00,1,1,0,,Allanaron un inmueble en avenida Uruguay,El Tribuno
+120,4.0,4,1.00,1,1,0,,"De denunciar la ""escuela fantasma"" a ser investigada por tener 2.306 faltas",El Tribuno
+121,4.0,4,1.00,1,1,0,,Acusan a un empresario de incumplir un contrato de franquicia,La Gaceta
+122,4.0,4,1.00,1,1,0,,El crimen de Érika: “Sentí clarito cuando le hacía respiración boca a boca”,La Gaceta
+123,4.0,4,1.00,1,1,0,,Video: fue a pintarle la casa a una jubilada en Bernal y terminó robándole,TN
+124,4.0,4,1.00,1,1,0,,Rescataron a un hombre que estaba secuestrado por su exmujer: sospechan que lo drogaba para mantenerlo encerrado en el dormitorio,TN
+125,4.0,4,1.00,1,1,0,,Intendentes se reunieron para intercambiar experiencias sobre el programa Ojos en Alerta,La Nación
+126,4.0,4,1.00,1,1,0,Buenos Aires,El operativo sorpresa para detener a “Yani la Pistolera” en Esteban Echeverría: armas ocultas y droga por toda la casa,Infobae
+127,4.0,4,1.00,1,1,0,,Video: los violentos ataques de la banda que robaba autos en el sur del Conurbano,Infobae
+128,4.0,4,1.00,1,1,0,Río Negro,Río Negro: la Policía asistió en la calle a un herido de arma blanca y luego halló a un cadáver en un desagüe,Infobae
+129,4.0,4,1.00,1,1,0,Santiago del Estero,La Banda: lo apuñalaron por celos mientras bebía y siguió tomando,El Liberal
+130,4.0,4,1.00,1,1,0,San Luis,"Violento ataque en el barrio San Pablo: pasó en moto, disparó hacia una vivienda e hirió a un perro",El Liberal
+131,4.0,4,1.00,1,1,0,Santa Fe,Bº Sargento Cabral: en una pelea callejera y detuvieron a un joven con pedido de captura,El Liberal
+132,4.0,4,1.00,1,1,0,Santa Fe,Choque y escape de gas en barrio Candioti durante la madrugada,El Litoral
+133,4.0,4,1.00,1,1,0,,Cuatro años de cárcel para pareja que cayó con 300 paquetes de marihuana,El Territorio
+134,4.0,4,1.00,1,1,0,Buenos Aires,Prisión en suspenso y libertad para misionero que cayó con cocaína en Ituzaingó,El Territorio
+135,4.0,4,1.00,1,1,0,Misiones,"Por sospechas de familiares, exhumarán el cadáver de un joven fallecido en Panambí",El Territorio
+136,4.0,4,1.00,1,1,0,,Un turista argentino fue asaltado tras concretar una cita por Grindr en Ciudad del Este,El Territorio
+137,4.0,4,1.00,1,1,0,Misiones,Una caída en moto terminó con dos detenidos y alcoholemias superiores a 2 gramos en Posadas,El Territorio
+138,4.0,4,1.00,1,1,0,,Tras la pista de los 200 mil dólares robados capturaron a un sospechoso,El Territorio
+139,4.0,4,1.00,1,1,0,,Denuncia por amenazas descubrió una situación de violencia familiar,El Territorio
+140,4.0,4,1.00,1,1,0,,"VIDEO. La mamá de Pelusa, a 20 años del crimen: “No hay un día que yo no tenga lágrimas en mis ojos”",El Tribuno
+141,4.0,4,1.00,1,1,0,Chubut,Persecución de película en Trelew: así detuvieron a uno de los acusados de degollar a un joven durante un robo,TN
+142,4.0,4,1.00,1,1,0,,Detuvieron a cinco sospechosos por un violento asalto a una mujer de 88 años en Mar del Plata: dos eran buscados por un homicidio,TN
+143,4.0,4,1.00,1,1,0,,"“Hola mamá, este es mi nuevo número”: secuestraron en una cárcel el celular usado en una estafa por WhatsApp",Infobae
+144,4.0,4,1.00,1,1,0,Misiones,Evelyn Rojas: el crimen que marcó un antes y un después en la Justicia de Misiones,El Territorio
+145,4.0,4,1.00,1,1,0,,"Ataque en la casa de la militante por los DDHH: ""Los grupos violentos siguen actuando""",El Tribuno
+146,4.0,4,1.00,1,1,0,,Le preguntó a la IA cómo robar una camioneta y terminó delatando a toda una banda,La Gaceta
+147,4.0,4,1.00,1,1,0,,"Ingresó a una rotonda, no respetó la prioridad de paso y chocó a un motociclista: tendrá que pagarle $34.956.000 de indemnización",TN
+148,4.0,4,1.00,1,1,0,,La mamá de la argentina que fue arrastrada por un río en Brasil pidió que no frenen la búsqueda: “Necesito respuestas”,TN
+149,4.0,4,1.00,1,1,0,,Mató a una joven en un choque y ahora cumple la domiciliaria en un country: 9 meses antes había protagonizado otro accidente fatal,TN
+150,4.0,4,1.00,1,1,0,,"El fuego arrasó el comedor “Mi Futuro”, de Melchor Romero: exigen a la Justicia que investigue qué pasó y el barrio pide ayuda para reconstruirlo",La Nación
+151,4.0,4,1.00,1,1,0,Santiago del Estero,Atacaron a puñaladas por la espalda a un joven en Santiago del Estero e investigan amenazas previas,Infobae
+152,4.0,4,1.00,1,1,0,Buenos Aires,Amordazaron a una pareja de jubilados en Berisso para robarles: se llevaron más de USD 8 mil y hasta una Virgen de Luján,Infobae
+153,4.0,4,1.00,1,1,0,,Cayó el excomisionado acusado de golpear a su ex,El Liberal
+154,4.0,4,1.00,1,1,0,,"Crimen de ""Titilo"": hermanos de 14 y 15 años, presos por asesinar accidentalmente a su amigo",El Liberal
+155,4.0,4,1.00,1,1,0,Misiones,Atropellaron a un hombre de 70 años en una aldea de Caraguatay y el conductor se dio a la fuga,El Territorio
+156,4.0,4,1.00,1,1,0,,9 de Julio: la Policía atrapó a dos ladrones e incautó 26 kilos de carne porcina,El Territorio
+157,4.0,4,1.00,1,1,0,,"Robó una camioneta y llevó a su ""chica"" a la comisaría",El Tribuno
+158,4.0,4,1.00,1,1,0,,"Alquiló un auto en sus vacaciones en Río de Janeiro, lo chocaron y le hicieron pagar el arreglo: la Justicia ordenó indemnizarlo",TN
+159,4.0,4,1.00,1,1,0,,Crímenes por encargo: crecen los casos de sicarios que matan por narcomenudeo,Clarín
+160,4.0,4,1.00,1,1,0,,Robaron en el jardín de infantes N°52; se llevaron canillas y un aire acondicionado,El Litoral
+161,4.0,4,1.00,1,1,0,,Orán: está acusado de hacerse pasar por abogado y estafar a numerosas personas,El Tribuno
+162,4.0,4,1.00,1,1,0,Santa Fe,Santa Fe actualizó suplementos salariales para agentes de policía y penitenciarios,La Capital
+163,4.0,4,1.00,1,1,0,,Grabaron en video los intentos desesperados para reanimar a Diego Maradona,La Nación
+164,4.0,4,1.00,1,1,0,,El cadáver enterrado en una estancia y la confesión que convirtió a una novia en testigo de un homicidio,La Nación
+165,4.0,4,1.00,1,1,0,CABA,"Almagro: tenía prohibido acercarse a su ex, quiso entrar por la fuerza en su trabajo y cuando llegó la policía intentó huir",La Nación
+166,4.0,4,1.00,1,1,0,Salta,Una mujer le robó las tarjetas en el gimnasio a una compañera en Salta: compró en un supermercado e hizo varias transferencias,Infobae
+167,4.0,4,1.00,1,1,0,Corrientes,El gobierno porteño recuperó un hotel ubicado a metros de avenida Corrientes: los usurpadores lo subalquilaban,Infobae
+168,4.0,4,1.00,1,1,0,,Profundo pesar por la muerte de una querida joven empleada farmacéutica,El Liberal
+169,4.0,4,1.00,1,1,0,,Una disputa familiar terminó con dos abogados denunciados y un video viral,El Liberal
+170,4.0,4,1.00,1,1,0,Buenos Aires,Nueve sujetos armados habrían golpeado a cuidador de un campo en Pellegrini,El Liberal
+171,4.0,4,1.00,1,1,0,,Colastiné Norte Futbol Club: por los robos suspendieron entrenamientos y la Copa de leche,El Litoral
+172,4.0,4,1.00,1,1,0,Buenos Aires,Piedrazo contra un patrullero durante un procedimiento en barrio Coronel Dorrego,El Litoral
+173,4.0,4,1.00,1,1,0,,Video: un exdiputado neuquino volcó con su kayak en un remolinoy estuvo 15 segundos bajo el agua,El Litoral
+174,4.0,4,1.00,1,1,0,,Caso Loan: prorrogaron las prisiones preventivas de los siete acusados,El Litoral
+175,4.0,4,1.00,1,1,0,,Salió a robar con lo que alguna vez fue un revólver y terminó arrestado,El Litoral
+176,4.0,4,1.00,1,1,0,,Detuvieron en San Javier a dos jóvenes por el robo de una moto,El Litoral
+177,4.0,4,1.00,1,1,0,,Rosario de la Frontera: denunció compras con sus tarjetas y reconoció como sospechosa a una conocida del gimnasio,El Tribuno
+178,4.0,4,1.00,1,1,0,,En dos años del Plan Güemes se llevan incautadas 7 toneladas de droga,El Tribuno
+179,4.0,4,1.00,1,1,0,,"Por celos, un joven armó una pelea y terminó detenido",El Tribuno
+180,4.0,4,1.00,1,1,0,,Atacó a su vecino septuagenario,El Tribuno
+181,4.0,4,1.00,1,1,0,Salta,"VIDEO. Embarcación: le robaron la moto, la encontró por su cuenta y enfrentó a quienes intentaban desarmarla",El Tribuno
+182,4.0,4,1.00,1,1,0,Salta,VIDEO. Una disputa entre primos terminó en un tiroteo en General Mosconi: hay tres detenidos,El Tribuno
+183,4.0,4,1.00,1,1,0,,Tiro Federal repudió la presunta agresión de un rugbier a un jubilado y rechazó que se vincule al club con el hecho,El Tribuno
+184,4.0,4,1.00,1,1,0,,Tratan de dar con el autor de un mortal tiroteo en barrio 144 Viviendas,La Gaceta
+185,4.0,4,1.00,1,1,0,,El titular de la Corte de la Nación prometió respaldo a a jueces y fiscales federales,La Gaceta
+186,4.0,4,1.00,1,1,0,Buenos Aires,Violento asalto a un vendedor de globos en Merlo: volvía de trabajar y un delincuente lo golpeó con un fierro,TN
+187,4.0,4,1.00,1,1,0,,Pasó casi 4 años sin poder usar su auto por una demora del seguro: la aseguradora acordó pagarle $15 millones,TN
+188,4.0,4,1.00,1,1,0,,Hinchas de Boca detenidos por desorden en un ómnibus y amenazas al chofer,La Capital
+189,4.0,4,1.00,1,1,0,,La novia de uno de los cabecillas de Los Menores fue detenida en un exclusivo condominio de Palos Verdes,La Capital
+190,4.0,4,1.00,1,1,0,,Una mujer de 55 años murió tras permanecer dos meses en estado vegetativo luego de someterse a una cirugía estética,La Nación
+191,4.0,4,1.00,1,1,0,,"Logos, isotipos y marcas: un nuevo “sistema integrado” busca identificar patrones comunes de las bandas narcos",La Nación
+192,4.0,4,1.00,1,1,0,Santiago del Estero,Extraditan a la Argentina al cuatrero brasileño que sembraba el terror en las costas del río Uruguay,Clarín
+193,4.0,4,1.00,1,1,0,,"Otra salvaje pelea de tránsito: iba a festejar que su hijo era abanderado, pero terminó con fractura de cráneo",Clarín
+194,4.0,4,1.00,1,1,0,,"Intentaron robar una caja fuerte de una empresa, pero estaba vacía y se enfrentaron a tiros con la Bonaerense: un ladrón muerto",Infobae
+195,4.0,4,1.00,1,1,0,Buenos Aires,Amenazó a una mujer por negarse a pagar una deuda con favores sexuales y fue detenido en General Rodríguez,Infobae
+196,4.0,4,1.00,1,1,0,,Una discusión en plena vía pública terminó a los tiros en La Plata,Infobae
+197,4.0,4,1.00,1,1,0,,Declara hoy la menor que acusa de abuso a un abogado,El Liberal
+198,4.0,4,1.00,1,1,0,,"Asesinato de Karen: ""Asfixia por sofocación"" y lesiones múltiples",El Liberal
+199,4.0,4,1.00,1,1,0,,Lo balearon cuando intentó defender a amiga en un asalto,El Liberal
+200,4.0,4,1.00,1,1,0,,"Su pareja encontró fotos de su prima e intentó herirlo con cuchillo, fue a la Policía a desahogarse",El Liberal
+201,4.0,4,1.00,1,1,0,,Remisero aceleró su auto y frustró un robo a mano armada,El Liberal
+202,4.0,4,1.00,1,1,0,,Brutalidad: salvaje sujeto agredió a su pareja con un cuchillo y le provocó nueve puntos en la mano,El Liberal
+203,4.0,4,1.00,1,1,0,,Noche de furia: tres personas heridas de bala en dos ataques armados,El Litoral
+204,4.0,4,1.00,1,1,0,San Juan,San Juan: una chica de 13 años está grave tras quemarse con alcohol mientras grababa un reto viral,El Litoral
+205,4.0,4,1.00,1,1,0,Santa Fe,Detuvieron a un hombre por un brutal crimen ocurrido en Humberto Primo,El Litoral
+206,4.0,4,1.00,1,1,0,Tucumán,Hallaron cuatro cóndores andinos muertos y enterrados en un cerro de Tucumán,El Litoral
+207,4.0,4,1.00,1,1,0,,De transferencias falsas al robo de un SUM: cuatro detenidos,El Territorio
+208,4.0,4,1.00,1,1,0,Entre Ríos,"Denunció que tres hombres la violaron en una fiesta en Entre Ríos: despertó desnuda, escapó y pidió ayuda en plena avenida",TN
+209,4.0,4,1.00,1,1,0,,"Un remisero chocó a un motociclista, le provocó una incapacidad permanente y la Justicia ordenó pagarle más de $162.000.000",TN
+210,4.0,4,1.00,1,1,0,,"Fue a la guardia, se enojó porque tardaron mucho en atenderlo y atacó a golpes a un empleado",TN
+211,4.0,4,1.00,1,1,0,,"Video: una mujer de 70 años fue atropellada por un motociclista en Bernal, la internaron y tuvieron que amputarle una pierna",TN
+212,3.9,9,0.43,2,3,4,Buenos Aires,Quién es la jefa de la viuda negra grabada infraganti: está presa por matar a una víctima en un ataque similar,La Nación | Infobae
+213,3.9,9,0.43,2,3,4,,Identificaron al hombre calcinado en el incendio de su vivienda en San Vicente,El Territorio | Infobae
+214,3.3,5,0.67,1,2,1,,Un ciclista murió al ser atropellado por un auto que circulaba a alta velocidad en zona sur,La Capital
+215,3.3,5,0.67,1,2,1,,Controlaron un principio de incendio en un centro de adicciones de Posadas,El Territorio
+216,3.3,5,0.67,1,2,1,,Choque fatal de Mariana Ibáñez: declaran hoy el acompañante del futbolista Nahuel Ferreyra y efectivos policiales,El Liberal
+217,3.3,5,0.67,1,2,1,Misiones,Mordió a un policía y terminó arrestado en Posadas,El Territorio
+218,3.2,8,0.40,2,2,3,Salta,Golpe comando a una distribuidora de Salta: ingresaron durante la madrugada y se llevaron alrededor de 100 mil dólares,Infobae | El Tribuno
+219,3.2,8,0.40,2,2,3,Entre Ríos,Macabro hallazgo en Entre Ríos: encontraron a dos hombres muertos dentro de un auto,TN | La Gaceta
+220,3.0,12,0.25,3,3,9,,Accidente en la Ruta 88: murieron dos motociclistas tras chocar contra un auto cerca del santuario de la Difunta Correa,Infobae | El Liberal | TN
+221,3.0,9,0.33,2,3,6,,Rosario: dos muertos y dos heridos graves en un choque entre una camioneta y un camión,La Nación | El Litoral
+222,3.0,6,0.50,1,3,3,Santiago del Estero,Apuñalaron a un motociclista en la espalda y el rostro en Termas de Río Hondo,El Liberal
+223,2.7,8,0.33,2,2,1,,“¡Se llevaron a papá!”: condenaron a los tres acusados del secuestro extorsivo de un empresario al que liberaron en el Bajo Flores,La Nación | La Gaceta
+224,2.6,12,0.21,3,3,4,CABA,Indignación en el juicio al motociclista que mató a un nene y escapó: cambian la acusación por una más leve,La Nación | Clarín | Infobae
+225,2.0,8,0.25,2,2,2,,Ataque en la escuela de danza: cuándo se conocerá el fallo del juicio al acusado de apuñalar a dos bailarinas,Clarín | Infobae
+226,2.0,5,0.40,1,2,3,,Un hombre se resistió a un asalto y fue acuchillado en un hombre,El Liberal
+227,2.0,5,0.40,1,2,3,,San Martín: un hombre fue detenido por atacar con un machete a una mujer,El Territorio
+228,2.0,4,0.50,1,1,1,,Preocupación en Puerto Norte por una seguidilla de robos a comercios durante la madrugada,La Capital
+229,2.0,4,0.50,1,1,0,,"Crímenes, torturas y cadáveres en bolsas en barrio Gráfico: a juicio tres integrantes de una banda narco",La Capital
+230,2.0,4,0.50,1,1,1,,"Insultos, una pelea y un crimen a puñaladas en barrio Santa Lucía: imputaron a un acusado",La Capital
+231,2.0,4,0.50,1,1,1,,"El crimen de Nora Dalmasso: acusaciones absurdas, el principal sospechoso libre y 20 años de impunidad",Clarín
+232,2.0,4,0.50,1,1,1,,Un sargento de la Federal quedó imputado por formar parte de una red narco que traficaba cocaína desde Bolivia,Infobae
+233,2.0,4,0.50,1,1,1,Buenos Aires,Pidieron destituir a un juez de San Isidro para indagarlo por abuso y amenazas: las graves acusaciones en su contra,Infobae
+234,2.0,4,0.50,1,1,1,Buenos Aires,Hallaron muerto a un joven de 19 años que había ingresado a las aguas de un canal del río Luján en Tigre,Infobae
+235,2.0,4,0.50,1,1,1,,"La Fiscal General pidió fortalecer el trabajo en red para garantizar la protección integral de niñas, niños y adolescentes",El Liberal
+236,2.0,4,0.50,1,1,1,Santiago del Estero,"Santiago del Estero, entre las provincias alcanzadas por un operativo internacional contra la explotación sexual infantil",El Liberal
+237,2.0,4,0.50,1,1,1,,Dramático ataque en una escuela de Puestito de San Antonio: un perro mordió a un nene de 8 años y terminó en el Cepsi,El Liberal
+238,2.0,4,0.50,1,1,1,,Gobierno asegura que seguirá derribando e inactivando bunkers,El Litoral
+239,2.0,4,0.50,1,1,1,,Acordó cuatro de años de cárcel por recibir droga por encomiendas,El Territorio
+240,2.0,4,0.50,1,1,1,,"Isla Apipé: Prefectura allanó una vivienda y secuestró drogas, motos y dinero",El Territorio
+241,2.0,4,0.50,1,1,1,,El periodista Maximiliano Rodríguez declaró ante la Fiscalía y se amparó en el secreto de sus fuentes,El Tribuno
+242,2.0,4,0.50,1,1,1,Santa Cruz,"Una joven murió en un incendio en Santa Cruz y su expareja es el principal sospechoso, pero está libre: el reclamo de la familia",TN
+243,2.0,4,0.50,1,1,1,,Una mujer y su hijo fueron rescatados tras pedir ayuda desde un auto: detuvieron al conductor por privación de la libertad,TN
+244,2.0,4,0.50,1,1,1,Misiones,Encomiendas con marihuana: cuatro imputados por trasladar 12 kilos de Misiones a Casilda,La Capital
+245,2.0,4,0.50,1,1,1,,Arrestaron a dos adolescentes por un crimen en la zona sur de la ciudad,La Capital
+246,2.0,4,0.50,1,1,1,Salta,Investigan la muerte de un menor en una vivienda de Salta y hay un detenido,Infobae
+247,2.0,4,0.50,1,1,1,San Luis,Investigan un abuso sexual a una menor de 15 años en barrio Villa del Carmen,El Liberal
+248,2.0,4,0.50,1,1,1,,Detienen a un sospechoso tras un violento ataque y destrozos en el barrio Parque del Río I,El Liberal
+249,2.0,4,0.50,1,1,1,,"Niña de 12 años se embarazó dos veces en lo que va del año: su novio, de 17 años, está detenido",El Liberal
+250,2.0,4,0.50,1,1,1,Santa Fe,Realizaron un amplio operativo en chatarrerias de la ciudad de Santa Fe,El Litoral
+251,2.0,4,0.50,1,1,1,,Sospechan que intentaba robar cables y sufrió una descarga que lo dejó en estado crítico,El Territorio
+252,2.0,4,0.50,1,1,1,,"Mató a puñaladas a una mujer, reconoció el crimen y acordó 10 años de prisión, pero pidió seguir con prisión domiciliaria",TN
+253,2.0,4,0.50,1,1,0,Chubut,La Justicia confirmó la condena al empresario que pasó con una topadora y mató a cientos de pingüinos en Chubut,TN
+254,2.0,4,0.50,1,1,1,,"La muerte de Luciana Torres, bajo sospecha: la querella apunta a un femicidio y ya hay fecha para una audiencia clave",TN
+255,2.0,4,0.50,1,1,1,,Imputaron a ocho personas ligadas a la causa del ex fiscal Mariano Artacho,La Capital
+256,2.0,4,0.50,1,1,1,,Una familia denuncia que un policía les disparó: la causa no avanza y tienen miedo,La Capital
+257,2.0,4,0.50,1,1,1,,Zona oeste: secuestran cocaína en dos operativos y detienen a tres adultos y un menor de edad,La Capital
+258,2.0,4,0.50,1,1,1,,Agravaron la acusación a un ex fiscal de Rosario: desvió mil millones de pesos de cuentas bancarias judiciales,Infobae
+259,2.0,4,0.50,1,1,1,,Sargento de la policía fue agredido por su pareja durante una discusión,El Liberal
+260,2.0,4,0.50,1,1,1,,Cámara de Apelaciones confirmó excarcelación de supuesto narco bandeño,El Liberal
+261,2.0,4,0.50,1,1,1,,Tensión en una óptica de avenida Luján por una toma de rehenes,El Litoral
+262,2.0,4,0.50,1,1,1,Santa Fe,Un camión perdió el control y chocó contra el guardarraíl en la Circunvalación de Santa Fe,El Litoral
+263,2.0,4,0.50,1,1,0,,"Caso Santiago Liquín: ""Esperamos una condena ejemplar""",El Tribuno
+264,2.0,4,0.50,1,1,0,,Barrio Juan Manuel de Rosas: llevarán a juicio al hombre acusado de atropellar con un camión a un adolescente,El Tribuno
+265,2.0,4,0.50,1,1,1,,Jornada maratónica por la indagatoria de Pablo Gauffín,El Tribuno
+266,2.0,4,0.50,1,1,1,,Denuncian a un complejo de Lomas de Tafí por una muerte,La Gaceta
+267,2.0,4,0.50,1,1,0,,"La condenaron por el crimen de su marido y ahora la imputaron por el asesinato de su hijo, a horas de que prescribiera la causa",TN
+268,2.0,4,0.50,1,1,1,,"Extraditaron desde España a uno de los socios narco de ""Bebote"" Álvarez",Infobae
+269,2.0,4,0.50,1,1,1,Santiago del Estero,"Monte Quemado: ""Stiker"" amenazó a un policía en su casa por dinero",El Liberal
+270,2.0,4,0.50,1,1,1,,Golpearon a un adolescente de 14 años a la salida de un cumpleaños para robarle el celular,El Liberal
+271,2.0,4,0.50,1,1,1,,"Murió el joven de 19 años que había sido baleado con una ""tumbera"": El comunicado del Club Banfield",El Liberal
+272,2.0,4,0.50,1,1,1,,"Fueron a comprar a un mayorista, les robaron dentro del auto y la Justicia ordenó indemnizarlos con $86.744",TN
+273,2.0,4,0.50,1,1,1,,“Sería una noticia mundial”: los chats que revelan el ambicioso plan de una banda de boqueteros para robar un banco,La Nación
+274,2.0,4,0.50,1,1,1,Río Negro,Imputaron y dictaron prisión preventiva para el nieto de la mujer de 92 años asesinada en Cipolletti,Infobae
+275,2.0,4,0.50,1,1,1,,VIDEO. Violento enfrentamiento con palo y cuchillo a la salida de un boliche en la capital santiagueña,El Liberal
+276,2.0,4,0.50,1,1,1,,Encontraron muerto a un hombre de 52 años dentro de su casa en barrio Roma,El Litoral
+277,2.0,4,0.50,1,1,1,Misiones,Bomberos trabajaron en el incendio de una vivienda en Gobernador Roca,El Territorio
+278,2.0,4,0.50,1,1,1,Córdoba,Córdoba: encontraron muerto a un hombre en su casa y su hermano quedó detenido como el principal sospechoso,TN
+279,2.0,4,0.50,1,1,1,,Una nena de 2 años fue golpeada en la cabeza por una piedra durante una pelea entre vecinos y está en terapia intensiva,TN
+280,2.0,4,0.50,1,1,1,Córdoba,Atraparon a una mujer que usaba menores para vender droga en Córdoba,Infobae
+281,2.0,4,0.50,1,1,1,Buenos Aires,Fuga loca: de Colastiné hasta bulevar Pellegrini a 160 k/hora; terminó detenido,El Litoral
+282,2.0,4,0.50,1,1,1,Misiones,"Por segunda vez en menos de dos semanas, robaron en el club Olimpia de Oberá",El Territorio
+283,2.0,4,0.50,1,1,1,,Tarde violenta en el fútbol de Cerrillos: la Policía tuvo que despejar a 60 simpatizantes en la cancha de Los Álamos,El Tribuno
+284,2.0,4,0.50,1,1,1,,Violencia de género en San Lorenzo: lo detuvieron porque prendió fuego a su pareja,La Capital
+285,2.0,4,0.50,1,1,1,,Alerta por una fuga de gas a metros del puente de Gerli: cortaron el tránsito y los vecinos se autoevacuaron,Infobae
+286,2.0,4,0.50,1,1,0,,"Condenaron a diez años al único detenido por el homicidio de Tomás Alarcón, el joven atacado frente a un hospital en Bariloche",Infobae
+287,2.0,4,0.50,1,1,1,San Juan,Tragedia en San Juan: un nene de 2 años murió tras caer a una pileta en un complejo de cabañas,Infobae
+288,2.0,4,0.50,1,1,0,,Juicio a Lotocki: la fiscal pidió precisiones y nuevos puntos periciales en el análisis solicitado por la defensa,El Litoral
+289,2.0,4,0.50,1,1,1,,"Puerto Libertad: operativos de seguridad dejó tres demorados, droga incautada y una moto secuestrada",El Territorio
+290,2.0,4,0.50,1,1,1,,Niño de 12 años cayó de un caballo y murió en San Pedro,El Territorio
+291,2.0,4,0.50,1,1,0,Chubut,Juicio por jurados en Chubut: acusan a una mujer de envenenar a un hombre y simular un suicidio para salvar a su hijo,TN
+292,2.0,4,0.50,1,1,1,Chubut,Un ginecólogo murió mientras estaba de guardia en un hospital de Comodoro Rivadavia: investigan qué le pasó,TN
+293,2.0,4,0.50,1,1,0,,Lo invitaron a un asado en Ybarlucea y lo acribillaron: piden perpetua para tres acusados,La Capital
+294,2.0,4,0.50,1,1,1,,Llegó a la casa de su ex para buscar a su hijo y la golpeó,El Liberal
+295,2.0,4,0.50,1,1,0,Santa Fe,Condenaron a un hombre que le disparó con una carabina a una perrita en Las Palmeras,El Litoral
+296,2.0,4,0.50,1,1,1,,Pericias revelaron que el incendio fatal fue intencional: hay un detenido,El Territorio
+297,2.0,4,0.50,1,1,0,Salta,El pedófilo de Molinos fue condenado a siete años de prisión,El Tribuno
+298,2.0,4,0.50,1,1,0,,Un hombre asesinó a su pareja y ocultó su cuerpo durante 20 días debajo de un placard en Rosario: podría recibir prisión perpetua,TN
+299,1.8,8,0.22,2,2,7,,“Vi la película en vivo”: un audio confirmaría que el triple crimen que conmocionó al país fue transmitido en tiempo real,La Nación | Infobae
+300,1.7,5,0.33,1,2,1,,Causa Oldani: cuatro declaraciones de alto impacto político cierran el juicio por la fuga de dólares,El Litoral
+301,1.6,12,0.14,3,3,19,Chubut,Liberaron al bioquímico acusado de mantener secuestrada a su familia durante cuatro años en Esquel,Infobae | La Nación | TN
+302,1.6,6,0.27,1,3,8,,Un incendio se desató en un inquilinato de Puerto Iguazú y los bomberos trabajan en el lugar,El Territorio
+303,1.3,8,0.17,2,2,4,,Condenan a un hombre por abusar sexualmente de una niña de siete años,La Nación | Infobae
+304,1.3,4,0.33,1,1,2,,Aliados por la Infancia VII: 15 imputados en un operativo internacional contra la distribución de imágenes de abuso infantil,La Nación
+305,1.3,4,0.33,1,1,2,,Pornografía infantil: reimputaron y agravaron la situación de dos hombres,El Litoral
+306,1.3,4,0.33,1,1,2,,Dos detenidos por hechos de violencia de género y conflicto familiar,El Territorio
+307,1.3,4,0.33,1,1,2,Misiones,Rechazaron pedido de prisión domiciliaria para político acusado de abusar a su sobrina en Eldorado,El Territorio
+308,1.3,4,0.33,1,1,2,,Iguazú: incautaron cocaína valuada en más de 40 millones de pesos,El Territorio
+309,1.3,4,0.33,1,1,2,,Un policía federal fue esencial para traficar 204 kg de cocaína,El Tribuno
+310,1.3,4,0.33,1,1,2,Misiones,Un conductor de 82 años chocó contra un comercio de Eldorado al intentar estacionar,El Territorio
+311,1.3,4,0.33,1,1,2,,Robó joyas en La Lucinda pero no irá a la cárcel,El Tribuno
+312,1.3,4,0.33,1,1,2,,Murió una motociclista internada tras un choque con un auto en el centro rosarino,La Capital
+313,1.3,4,0.33,1,1,2,,"Después de casi dos semanas de angustia, encontraron a Cristian Romero en Paraná",El Litoral
+314,1.3,4,0.33,1,1,2,,Siete muertes en noviembre y una cifra que preocupa,El Tribuno
+315,1.3,4,0.33,1,1,2,,"Denunció el robo de su auto en La Matanza, la aseguradora no le pagó y fue a la Justicia: deberán indemnizarlo con $22,9 millones",TN
+316,1.3,4,0.33,1,1,2,,Rosario: mataron a un hombre de un disparo en el cráneo,El Litoral
+317,1.3,4,0.33,1,1,2,,Pinamar: un hombre volcó con un cuatriciclo en La Frontera y quedó internado en terapia intensiva,Infobae
+318,1.3,4,0.33,1,1,2,,Nuevo revés para el profesor Trigatti en la Corte Suprema santafesina,El Litoral
+319,1.3,4,0.33,1,1,2,,Rescataron a cuatro adolescentes que quedaron aislados por las lluvias en el dique Cabra Corral,El Tribuno
+320,1.3,4,0.33,1,1,2,,Atacaron a golpes a una mujer a la salida de un boliche y detuvieron a una joven por tentativa de homicidio,Infobae
+321,1.3,4,0.33,1,1,2,,Cayó en el microcentro porteño un prófugo buscado desde hacía seis años por abusar de su hijastra,Infobae
+322,1.3,4,0.33,1,1,2,,El streamer Chaipa grabó la pelea que tuvo con su novia la noche de su detención: el video y los chats con los que se defiende,Infobae
+323,1.3,4,0.33,1,1,2,Santa Fe,Padre e hijo presos por vender drogas en la ciudad de Santa Fe,El Litoral
+324,1.2,8,0.15,2,2,11,Santa Fe,Seguirá preso el farmacéutico acusado de ejecutar a tiros al carnicero de Villa Guillermina,El Litoral | La Capital
+325,1.2,6,0.20,1,3,12,,"Le robaron el auto, el seguro rechazó la cobertura porque dijo que lo usaba para una aplicación y fue a la Justicia",TN
+326,1.0,6,0.17,1,3,6,Misiones,Fiscalía pidió 23 años de cárcel para mujer trans acusada de abusar de dos de sus hijos,El Territorio
+327,1.0,4,0.25,1,1,1,Salta,Prendió fuego a su ex pareja porque le pidió dinero para la comida y fue condenado a cinco años de prisión en Salta,Infobae
+328,1.0,4,0.25,1,1,3,,"Golpe al narcomenudeo en el barrio Campo Contreras: detuvieron a un sujeto y secuestraron marihuana, cocaína y una moto",El Liberal
+329,1.0,4,0.25,1,1,3,,"Violó una restricción judicial, entró al terreno de su expareja y le robó el medidor de luz",La Gaceta
+330,1.0,4,0.25,1,1,3,Catamarca,Detuvieron a una pareja que atacó a puñaladas a un hombre en Catamarca,Infobae
+331,1.0,4,0.25,1,1,1,,Caso Tehuel de la Torre: pidieron que el jurado contra el segundo acusado incluya personas trans,Infobae
+332,1.0,4,0.25,1,1,3,,Fatal accidente en Manucho: una mujer murió en un choque entre un camión y dos autos,El Litoral
+333,1.0,4,0.25,1,1,3,,San Pedro: detuvieron a un hombre por amenazar de muerte a su ex,El Territorio
+334,1.0,4,0.25,1,1,1,,Piden juzgar a Callejero Fino por portación de un arma,El Tribuno
+335,1.0,4,0.25,1,1,3,,"Incautaron 85 kilos de marihuana durante un operativo en Orán, los sospechosos se dieron a la fuga",El Tribuno
+336,1.0,4,0.25,1,1,3,,ADN del crimen. Cientos de policías en decenas de allanamientos fueron enviados contra el sicario más sanguinario de Fuerte Apache,La Nación
+337,1.0,4,0.25,1,1,3,Santa Fe,Hersilia: una camioneta con seis ocupantes despistó y chocó contra una columna y un árbol,El Litoral
+338,1.0,4,0.25,1,1,3,Misiones,Choque en cadena en Jardín América dejó una persona hospitalizada,El Territorio
+339,1.0,4,0.25,1,1,3,,“¿Qué estás haciendo con la plata?“: el reproche del capo narco de Rosario a su hijo,Infobae
+340,1.0,4,0.25,1,1,1,,Solicitó domiciliaria un herrero condenado a prisión perpetua por enrejar casa y matar a esposa,El Liberal
+341,1.0,4,0.25,1,1,1,,"Pagó la mitad de una casa de 60 m², la constructora abandonó la obra y la Justicia la condenó a pagar $49.900.000",TN
+342,1.0,4,0.25,1,1,1,,Atropelló y mató a una madre y a su hija cuando conducía a exceso de velocidad: fue a juicio pero no irá a la cárcel,La Nación
+343,1.0,4,0.25,1,1,1,Salta,Mataron a un cobrador de bingo tras robarle en Salta y ahora serán enjuiciados por un jurado popular,Infobae
+344,0.8,16,0.05,4,4,36,Corrientes,"Ratifican la condena por abuso sexual para uno de los hijos de Nancy Godoy, la maestra rural asesinada en Corrientes",TN | Infobae | Clarín | Diario Popular
+345,0.8,4,0.20,1,1,4,,Lo balearon en la cabeza frente a su casa y está grave,La Gaceta
+346,0.8,4,0.20,1,1,4,Santiago del Estero,Macabro hallazgo en Fernández: una joven encontró restos óseos humanos en un canal de riego,El Liberal
+347,0.8,4,0.20,1,1,4,Misiones,Un adolescente murió atropellado por un camión en Garupá,El Territorio
+348,0.8,4,0.20,1,1,4,Salta,Vuelco en Rosario de Lerma: un conductor de 41 años dio positivo en alcoholemia en la ruta 36,El Tribuno
+349,0.8,4,0.20,1,1,4,Córdoba,Atraparon a un hombre que intentaba ingresar a un penal de Córdoba con marihuana oculta en un par de zapatillas,Infobae
+350,0.7,4,0.17,1,1,2,,Máxima condena para el joven que atacó sexualmente y quemó viva a su prima de ocho años,La Nación
+351,0.7,4,0.17,1,1,2,,Fue al ginecólogo y descubrió que el médico usaba anteojos inteligentes para grabarla: ahora lo juzgan por abuso sexual,La Gaceta
+352,0.7,4,0.17,1,1,5,,"“Soy Felicitas, no La Toretto”: el descargo de la joven acusada de atropellar y matar a un motociclista",La Gaceta
+353,0.7,4,0.17,1,1,5,,Entró a robar de madrugada en un comercio y fue descubierto: quedó con prisión preventiva,La Gaceta
+354,0.7,4,0.17,1,1,5,,ETS281126-012N02-Cabeza de Buey: dos heridos tras un choque en la ruta,El Tribuno
+355,0.7,4,0.17,1,1,5,Córdoba,Un hombre murió atropellado cuando cruzaba la Ruta 19 en Córdoba: detuvieron al conductor y lo imputaron por homicidio,TN
+356,0.7,4,0.17,1,1,5,Santa Fe,Ruta Nacional 34: volcó un camión entre Sunchales y Tacural,El Litoral
+357,0.7,4,0.17,1,1,2,,"Juicio por jurados en Tartagal: ""Quemaron la camioneta para ocultar el crimen""",El Tribuno
+358,0.6,8,0.08,2,2,11,,La causa Loan suma una nueva ronda de testimonios mientras los siete acusados seguirán detenidos,Infobae | TN
+359,0.6,4,0.14,1,1,6,,Crimen de un chico de 13 años en Cerrillos: ya son seis los imputados con prisión preventiva,El Tribuno
+360,0.6,4,0.14,1,1,6,Santiago del Estero,Grave accidente en Frías: un motociclista permanece internado en estado delicado tras chocar contra un auto,El Liberal
+361,0.5,8,0.07,2,2,13,,Juicio por Loan: qué declararon los testigos y quiénes siguen detenidos,Diario Popular | El Litoral
+362,0.5,10,0.05,1,7,70,Tucumán,El crimen de Érika Álvarez: ¿qué pasó con los celulares de la víctima y de Sosa?,La Gaceta
+363,0.4,4,0.11,1,1,8,,Encontraron muertos de un balazo a un policía y a su pareja: sospechan de un femicidio seguido de suicidio,Clarín
+364,0.4,4,0.11,1,1,8,Misiones,Dos personas sufrieron lesiones graves y cinco resultaron con heridas leves tras un choque frontal en Puerto Rico,El Territorio
+365,0.4,4,0.10,1,1,9,,"Le robaron su moto estacionada con traba volante frente a su casa, el seguro se negó a pagar y la Justicia ordenó indemnizarlo",TN
+366,0.3,4,0.07,1,1,6,,Juzgan a dos hombres por apuñalar a sus vecinos en Lastenia,La Gaceta
+367,0.2,4,0.06,1,1,8,,"Lo condenaron por violar a su hijastra, vivía con su hija de 15 años y cayó por tenencia de material de abuso sexual infantil",Infobae
+368,0.2,4,0.06,1,1,17,,Crimen de Érika Álvarez: un testigo complicó a Sosa al contar que lo encontró con una pala y reveló que le vendía cocaína,La Gaceta
+369,0.2,4,0.05,1,1,18,,"La queja por las mujeres presas por la fuga de Leonardo Bertulazzi: colchones infectados, agua contaminada y hacinadas",Clarín
+370,0.2,4,0.05,1,1,10,Santa Fe,Villa Gobernador Gálvez: condenaron a 18 años a uno de los asesinos de un comerciante,La Capital
+371,0.1,4,0.03,1,1,19,,El juicio por el crimen de Érika: qué dijo Navarro Flores sobre cada uno de los acusados,La Gaceta
+372,0.1,4,0.02,1,1,21,,El juicio por el crimen de Érika: el curioso método para vender droga que habría usado Sosa,La Gaceta
